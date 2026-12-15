@@ -80,7 +80,7 @@ resource "aws_dynamodb_table" "kcl" {
 
 module "kcl_autoscaling" {
   source  = "snowplow-devops/dynamodb-autoscaling/aws"
-  version = "0.2.0"
+  version = "0.2.3"
 
   table_name = aws_dynamodb_table.kcl.id
 
