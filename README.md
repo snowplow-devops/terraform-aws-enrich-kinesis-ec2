@@ -29,21 +29,21 @@ By default this module enables 5 enrichments which you can find in the `template
 ```hcl
 module "raw_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "raw-stream"
 }
 
 module "enriched_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "enriched-stream"
 }
 
 module "bad_1_stream" {
   source  = "snowplow-devops/kinesis-stream/aws"
-  version = "0.2.0"
+  version = "0.3.3"
 
   name = "bad-1-stream"
 }
